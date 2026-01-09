@@ -1,0 +1,31 @@
+timestamp,task_id,field,old_value,new_value,user_role
+2026-01-08T20:33:24.413360,1,status,Not Started,Ready for Review,Reviewer
+2026-01-08T20:33:24.455686,2,status,Not Started,Ready for Review,Reviewer
+2026-01-08T20:33:24.498067,3,status,Not Started,Ready for Review,Reviewer
+2026-01-08T20:33:24.543019,4,status,Not Started,Ready for Review,Reviewer
+2026-01-08T20:33:24.587165,5,status,Not Started,Ready for Review,Reviewer
+2026-01-08T20:33:24.633632,6,status,Not Started,Ready for Review,Reviewer
+2026-01-08T20:33:24.677033,7,status,Not Started,Ready for Review,Reviewer
+2026-01-08T20:33:24.720643,8,status,Not Started,Ready for Review,Reviewer
+2026-01-08T20:33:24.763046,9,status,Not Started,Ready for Review,Reviewer
+2026-01-08T20:33:24.806074,10,status,Not Started,Ready for Review,Reviewer
+2026-01-08T20:33:24.850832,11,status,Not Started,Ready for Review,Reviewer
+2026-01-08T20:33:24.894808,12,status,Not Started,Ready for Review,Reviewer
+2026-01-08T20:33:50.777840,1,completion_date,,2026-01-08,Preparer
+2026-01-08T20:33:55.476699,1,status,Ready for Review,In Progress,Preparer
+2026-01-08T20:34:28.799213,1,notes,,I found 10 forms.  I still need my Fidelity 1099-INT and DIV forms.,Preparer
+2026-01-08T20:34:36.720267,2,status,Ready for Review,In Progress,Preparer
+2026-01-08T20:34:39.302958,2,completion_date,,2026-01-08,Preparer
+2026-01-08T20:34:45.079508,2,notes,,I found 10 forms.  I still need my Fidelity 1099-INT and DIV forms.,Preparer
+2026-01-08T20:34:48.452879,3,status,Ready for Review,In Progress,Preparer
+2026-01-08T20:35:22.875722,3,notes,,I processed 8 forms.  I still need to process Fidelity 1099-INT and DIV forms.,Preparer
+2026-01-08T20:35:25.157722,3,completion_date,,2026-01-08,Preparer
+2026-01-08T20:35:35.905647,4,status,Ready for Review,Not Started,Preparer
+2026-01-08T20:35:37.820334,5,status,Ready for Review,Not Started,Preparer
+2026-01-08T20:35:40.472337,6,status,Ready for Review,Not Started,Preparer
+2026-01-08T20:35:43.237406,7,status,Ready for Review,Not Started,Preparer
+2026-01-08T20:35:47.101535,8,status,Ready for Review,Not Started,Preparer
+2026-01-08T20:35:50.730316,9,status,Ready for Review,Not Started,Preparer
+2026-01-08T20:35:53.558909,10,status,Ready for Review,Not Started,Preparer
+2026-01-08T20:35:57.600334,11,status,Ready for Review,Not Started,Preparer
+2026-01-08T20:35:59.975205,12,status,Ready for Review,Not Started,Preparer

@@ -1,0 +1,81 @@
+# Example Config File (workflow_config.yaml)
+
+name: "Honey Do List"
+
+tasks:
+  - seq: 1
+    name: "Thursday Night - Take Out the Trash Bins to the Street."
+  - seq: 2
+    name: "Go to Italian Consulate Friday AM"
+  - seq: 3
+    name: "Normalize and clean data"
+  - seq: 4
+    name: "Compute holding periods"
+  - seq: 5
+    name: "Determine covered vs non-covered"
+  - seq: 6
+    name: "Assign Form 8949 categories"
+  - seq: 7
+    name: "Group transactions by category"
+  - seq: 8
+    name: "Summarize totals"
+  - seq: 9
+    name: "Prepare Form 8949 pages"
+  - seq: 10
+    name: "Transfer totals to Schedule D"
+  - seq: 11
+    name: "Attach broker statements"
+  - seq: 12
+    name: "Finalize workpapers"
+
+dependencies:
+  3: [1, 2]
+  4: [3]
+  5: [3]
+  6: [4, 5]
+  7: [6]
+  8: [7]
+  9: [8]
+  10: [9]
+  11: [10]
+  12: [10, 11]
+
+roles:
+  Preparer:
+    allowed_statuses:
+      - Not Started
+      - In Progress
+      - Ready for Review
+  Reviewer:
+    allowed_statuses:
+      - Ready for Review
+      - Finalized
+  Auditor:
+    allowed_statuses:
+      - Ready for Audit
+      - Audit In Progress
+      - Audit DONE
+
+
+transitions:
+  Not Started:
+    - In Progress
+  In Progress:
+    - Ready for Review
+  Ready for Review:
+    - Finalized
+  Finalized:
+    - Archived
+
+dependency_rules:
+  Ready for Review:
+    allowed_statuses:
+      - In Progress
+      - Ready for Review
+      - Finalized
+      - Ready for Audit
+  Finalized:
+    allowed_statuses:
+      - Finalized
+      - Archived
+      

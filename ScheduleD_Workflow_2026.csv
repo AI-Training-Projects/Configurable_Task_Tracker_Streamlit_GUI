@@ -1,0 +1,13 @@
+seq,task,status,completion_date,notes
+1,Collect all 1099-B forms,In Progress,2026-01-08,I found 10 forms.  I still need my Fidelity 1099-INT and DIV forms.
+2,Download broker CSV transaction files,In Progress,2026-01-08,I found 10 forms.  I still need my Fidelity 1099-INT and DIV forms.
+3,Normalize and clean transaction data,In Progress,2026-01-08,I processed 8 forms.  I still need to process Fidelity 1099-INT and DIV forms.
+4,Compute holding periods and term classification,Not Started,,
+5,Determine covered vs non-covered status,Not Started,,
+6,Assign Form 8949 categories (A–F),Not Started,,
+7,Group transactions by category,Not Started,,
+8,Summarize totals for each category,Not Started,,
+9,Prepare Form 8949 pages,Not Started,,
+10,Transfer totals to Schedule D,Not Started,,
+11,Attach broker statements (if applicable),Not Started,,
+12,Finalize Schedule D workpapers,Not Started,,
